@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montez&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Reem+Kufi:wght@400..700&family=Share+Tech+Mono&display=swap");
+body {
+  color: #2563eb;
+}
+h1{
+  text-align: center;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Montserrat", sans-serif;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  gap: 20px;
+background-color: white;
+padding: 50px;
+border-radius: 100px;
+box-shadow: 2px 3px 10px rgb(5, 4, 4);
+}
+
+input[type="text"],
+input[type="password"] ,
+input[type="submit"]
+ {
+  border: 2px groove #e11d48;
+  border-radius: 30px;
+  padding: 10px;
+  width: 300px;
+  background-color: #e11d48;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+  font-size: 14px;
+}
+.input-email{
+  border: 2px groove #e11d48;
+  border-radius: 30px;
+  padding: 10px;
+  width: 300px;
+  background-color: #e11d48;
+}button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}

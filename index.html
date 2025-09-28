@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <title>Eduzah News</title>
+</head>
+<body>
+<header>
+  <h2 class="main-topic">Eduzah news</h2>
+  <nav>
+    <div class="search">
+      <input type="search" name="w" placeholder="Search here..." />
+      <button type="submit">🔎</button>
+    </div>
+    <a href="./index.html" target="self">Home</a>
+    <a href="#About" target="_self">About me</a>
+    <a href="#contact-us" target="_self">Contact Us</a>
+    <section class="categories">
+      <div class="dropdown">
+        <button class="dropbtn">Category ⬇</button>
+        <div class="dropdown-content">
+          <a href="#Categories">Technology</a>
+          <a href="#Categories">Sports</a>
+          <a href="#Categories">Education</a>
+        </div>
+      </div>
+    </section>
+    <a href="./sign-up.html" target="_self">Sign Up</a>
+    <a href="./sign-in.html" target="_self">Login</a>
+  </nav>
+</header>
+
+<div class="hero2">
+  <div class="Hero">
+    <h2 class="hero-title">"Discover Fresh Sports, Technology and Education Articles Daily"</h2>
+    <p>
+      Everything you need about sports, technology, and education in one hub.
+      <br />
+      Enjoy in-depth, easy-to-read articles and insights every day.
+    </p>
+    <div class="Action">
+      <button onclick="window.location.href='#contact-us'">Contact Us</button>
+      <button onclick="window.location.href='#Categories'">Start Reading</button>
+    </div>
+  </div>
+  <div class="img">
+    <img class="eduzah" src="eduzah-ico-removebg-preview.png" alt="Eduzah logo" />
+  </div>
+</div>
+
+  <!-- About Section -->
+<section id="About-Me">
+  <div class="txt-About-Me">
+    <h2 class="h2-About-Me">About Us</h2>
+    <p>
+      We are a website that provides you with the latest and most reliable news from international sources such as the Ministry of Communications and Information Technology, the Ministry of Youth and Sports, and the Ministry of Education.
+    </p>
+    <button onclick="window.location.href='#Categories'" class="explore-About-Me">Explore More</button>
+  </div>
+
+  <div class="images-about-me">
+    <div class="top-images">
+      <img src="./sport.jpg" alt="image" class="sports-img">
+      <img src="./tech.jpg" alt="tech-img" class="teachnology-img">
+    </div>
+    <div class="bottom-image">
+      <img src="./edu.jpg" alt="edu-img" class="education-img">
+    </div>
+  </div>
+</section>
+    <h1 class="h1-categories">Categories</h1>
+  <!-- Categories Section -->
+  <section id="Categories">
+    <div class="technology">
+      <img src="./tech.jpg" alt="tech-img" class="tech-img">
+      <h1 class="h1-technology-Categories"> Technology</h1>
+      <p>Technology is the language of the age and the basis of progress.</p>
+      <p>All technology news is here</p>
+      <a href="https://mcit.gov.eg/ar" target="_blank">
+        <button class="button-technology"><b>Learn More</b></button>
+      </a>
+    </div>
+
+    <div class="education">
+      <img src="./edu.jpg" alt="edu-img" class="edu-img">
+      <h1 class="h1-education-Categories"> Education</h1>
+      <p>Education is the most important thing in modesty.</p>
+      <p>All Education news is here</p>
+      <a href="https://tech.moe.gov.eg/" target="_blank">
+      <button class="buuton-education"><b>Learn More</b></button>
+      </a>
+    </div>
+
+    <div class="Sports">
+      <img src="./sport.jpg" alt="sport-img" class="sport-img">
+      <h1 class="h1-education-Categories">Sports</h1>
+      <p>Sport is an important thing in life and it is very useful</p>
+      <p>All sports news is here</p>
+      <a href="https://www.emys.gov.eg/" target="_blank" class="a-Sports">
+        <button class="button-sports"><b>Learn More</b></button>
+      </a>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section id="contact-us" class="contact">
+    <h2>Contact Now</h2>
+    <form action="pross.php" method="post">
+      <label for="fname">Name:</label>
+      <input type="text" id="fname" name="fname" placeholder="Enter your name">
+
+      <label for="mail">Your Email:</label>
+      <input type="email" id="mail" name="mail" placeholder="Enter your Email">
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Enter your Message"></textarea>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Eduzah Times. All Rights Reserved.</p>
+    <div class="social">
+      <a href="https://www.facebook.com/Eduzah.egy"><i class="fa-brands fa-facebook"></i> Facebook</a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>
